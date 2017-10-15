@@ -13,8 +13,8 @@ If you like to contribute anything, please feel free to open issues and pull req
 A few basic pointers:  
 - Logos are stored as BlaBla_logo.png (255x160) and BlaBla_logo_scaled.png (64x40), inside _Agencies\_.
 - Agencies are defined in the _Agencies\Agents.cfg_ and come with manually defined _#autoLOC_ referers for localization/translation.  
-- Localizations have one dictionary per each language, all stored in _Localization\_.
-- _DecalSticker_ integration only via _ModuleManager_ patches, found in _MM_Patches\_.
+- Localizations have one dictionary per each language, all stored in Localization\.
+- _DecalSticker_ integration only via _ModuleManager_ patches, found in MM_Patches\.
 
 More might come eventually...
 
